@@ -1,0 +1,5 @@
+Build an entry for the make.fun bounty "Funniest One-Line Excuse for Being Late".
+Write one funny excuse for being late, at most 200 characters, on a single line.
+The program main.py must write the excuse to entry.txt inside $MAKEFUN_OUTPUT_DIR.
+Include a README with the live make.fun badges and set the repository About section.
+Commit and push to GitHub; do not submit the entry.
